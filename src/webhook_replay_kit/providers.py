@@ -69,7 +69,8 @@ class StripeProvider(Provider):
 
 
 PROVIDERS: dict[str, Provider] = {
-    p.name: p for p in (Provider(), GitHubProvider(), ShopifyProvider(), StripeProvider())
+    p.name: p for p in (Provider(), GitHubProvider(), ShopifyProvider(),
+    LinearProvider(), StripeProvider())
 }
 
 
